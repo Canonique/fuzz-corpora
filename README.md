@@ -46,4 +46,5 @@ Then, as the fuzz user, clone this repository to `/var/lib/progmasoft-fuzz/repo`
 
 ## License
 
-[MIT-0](LICENSE.txt). Participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+[MIT-0](LICENSE.txt). Progmasoft's own code is also covered by the [Progmasoft Patent Grant 1.1](PATENTS.md).
+Participation follows the [Code of Conduct](CODE_OF_CONDUCT.md).
