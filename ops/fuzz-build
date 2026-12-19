@@ -15,7 +15,7 @@ if [ -d "$src/.git" ]; then
 	git -C "$src" fetch -q origin devel
 	git -C "$src" checkout -q --detach FETCH_HEAD
 else
-	git clone -q --branch devel https://github.com/Progmasoft/catch3.git "$src"
+	git clone -q --branch devel https://github.com/Canonique/catch3.git "$src"
 fi
 
 cmake -S "$src" -B "$build" -G Ninja \
