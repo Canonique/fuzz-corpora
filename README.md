@@ -3,7 +3,7 @@
 
 # Fuzzing corpora
 
-The inputs that Progmasoft's continuous fuzzing keeps, and the inputs that made a target crash. A project's CI fuzzes
+The inputs that the continuous fuzzing of Catch3 keeps, and the inputs that made a target crash. A project's CI fuzzes
 for minutes on each pull request and every night; the continuous campaigns run without end on a Progmasoft server and
 keep what they learn here, so every run starts from everything found before.
 
@@ -17,7 +17,7 @@ Targets:
 
 | Project | Targets |
 | --- | --- |
-| [Catch3](https://github.com/Progmasoft/catch3) | `TestSpecParser`, `ProjectConfig`, `RunnerJson`, `RunnerOptions` (libFuzzer, ASan and UBSan) |
+| [Catch3](https://github.com/Canonique/catch3) | `TestSpecParser`, `ProjectConfig`, `RunnerJson`, `RunnerOptions` (libFuzzer, ASan and UBSan) |
 
 ## How the campaigns run
 
